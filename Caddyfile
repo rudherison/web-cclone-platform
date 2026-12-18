@@ -1,0 +1,4 @@
+{$WEBCCLONE_DOMAIN} {
+	tls {$ACME_EMAIL}
+	reverse_proxy web-cclone:8200
+}

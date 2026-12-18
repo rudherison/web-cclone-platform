@@ -70,6 +70,8 @@ revisada.
 Para o procedimento completo, consulte:
 
 - [Implantação, instalação e uso](./INSTALACAO_USO.md)
+- [Servidor central no datacenter](./README_CENTRAL.md)
+- [Arquitetura do MVP com agentes](./WEB-CCLONE_CENTRAL_AGENTES.md)
 
 ## Segurança
 
